@@ -284,22 +284,3 @@ These are long-term goals, not features currently implemented.
 
 ---
 
-## Contributing
-
-EVENTIDE OS is currently an individual learning and development project.
-
-Suggestions, discussions, and technical feedback are welcome.
-
-## License
-
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
-
----
-
-## Project Information
-
-**Project:** EVENTIDE OS  
-**Developer:** Purushottam Pelapkar  
-**Repository:** [github.com/purushottam08-nova/EVENTIDE-OS](https://github.com/purushottam08-nova/EVENTIDE-OS)
-
-**Precision at the Edge of the Unknown.**
