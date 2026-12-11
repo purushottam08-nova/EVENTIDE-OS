@@ -222,10 +222,4 @@ In a similar spirit, EVENTIDE OS represents the exploration of boundaries in com
 
 ---
 
-<p align="center">
-  <strong>EVENTIDE OS</strong>
-  <br/>
-  <em>Precision at the Edge of the Unknown.</em>
-  <br/><br/>
-  Built with curiosity. Engineered from the fundamentals.
-</p>
+
