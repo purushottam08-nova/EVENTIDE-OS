@@ -268,22 +268,6 @@ EVENTIDE OS follows a few core principles:
 
 ---
 
-## Future Possibilities
-
-Beyond v1.0, EVENTIDE OS may explore:
-
-- Improved memory management.
-- Process management and multitasking.
-- Filesystem support.
-- Additional hardware drivers.
-- Networking capabilities.
-- System calls and user-mode programs.
-- Graphical user interface.
-
-These are long-term goals, not features currently implemented.
-
----
-
 ## Contributing
 
 EVENTIDE OS is currently an individual learning and development project.
